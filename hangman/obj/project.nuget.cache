@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "cgX0CaqsOHI=",
+  "success": true,
+  "projectFilePath": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/hangman.csproj",
+  "expectedPackageFiles": [
+    "/Users/petercrossen/.nuget/packages/crypticwizard.randomwordgenerator/0.9.5/crypticwizard.randomwordgenerator.0.9.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/hangman.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/hangman.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

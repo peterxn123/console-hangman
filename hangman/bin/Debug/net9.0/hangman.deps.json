@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "hangman/1.0.0": {
+        "dependencies": {
+          "CrypticWizard.RandomWordGenerator": "0.9.5"
+        },
+        "runtime": {
+          "hangman.dll": {}
+        }
+      },
+      "CrypticWizard.RandomWordGenerator/0.9.5": {
+        "runtime": {
+          "lib/net6.0/RandomWordGenerator.dll": {
+            "assemblyVersion": "0.9.5.0",
+            "fileVersion": "0.9.5.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "hangman/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CrypticWizard.RandomWordGenerator/0.9.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3JXTo0kZn7bsbKzhJ+9HGxK8JmXmOT0PhvvQWFy9UsOS7YICI5QSjFKt+RSL8GbMQYQH4bmzAZLG8OFPZnQheg==",
+      "path": "crypticwizard.randomwordgenerator/0.9.5",
+      "hashPath": "crypticwizard.randomwordgenerator.0.9.5.nupkg.sha512"
+    }
+  }
+}

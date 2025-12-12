@@ -1,0 +1,116 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "CrypticWizard.RandomWordGenerator/0.9.5": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/RandomWordGenerator.dll": {}
+        },
+        "runtime": {
+          "lib/net6.0/RandomWordGenerator.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CrypticWizard.RandomWordGenerator/0.9.5": {
+      "sha512": "3JXTo0kZn7bsbKzhJ+9HGxK8JmXmOT0PhvvQWFy9UsOS7YICI5QSjFKt+RSL8GbMQYQH4bmzAZLG8OFPZnQheg==",
+      "type": "package",
+      "path": "crypticwizard.randomwordgenerator/0.9.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "crypticwizard.randomwordgenerator.0.9.5.nupkg.sha512",
+        "crypticwizard.randomwordgenerator.nuspec",
+        "icon.png",
+        "lib/net5.0/RandomWordGenerator.dll",
+        "lib/net6.0/RandomWordGenerator.dll",
+        "lib/netcoreapp3.1/RandomWordGenerator.dll"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "CrypticWizard.RandomWordGenerator >= 0.9.5"
+    ]
+  },
+  "packageFolders": {
+    "/Users/petercrossen/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/hangman.csproj",
+      "projectName": "hangman",
+      "projectPath": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/hangman.csproj",
+      "packagesPath": "/Users/petercrossen/.nuget/packages/",
+      "outputPath": "/Users/petercrossen/Library/CloudStorage/OneDrive-QueenElizabethSixthFormCollege/Programming Peter/conditionControlledLoops/hangman/hangman/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/petercrossen/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "dependencies": {
+          "CrypticWizard.RandomWordGenerator": {
+            "target": "Package",
+            "version": "[0.9.5, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
+    }
+  ]
+}
